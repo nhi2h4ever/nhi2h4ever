@@ -14,6 +14,18 @@ I work on **Retrieval-Augmented Generation (RAG)** and **Agentic Backend**. I tr
 
 ## Selected projects
 
+### MeKong-Assistant · Agentic Backend
+
+I test how an AI assistant handles a task when the user provides a goal but no reference answer. I compare the assistant’s final response with its tool calls and their results to check which steps it completed and where it needed human input.
+
+*Private repository* · Agent orchestration, tool use and human review
+
+### mekongai-template · Retrieval-Augmented Generation (RAG)
+
+I investigate why a document assistant might miss an answer that appears in the source file. For example, when the answer is in a table, I check whether the parser kept the row labels with their values and whether retrieval returned the right passage and source reference.
+
+*Private fork* · PDF and DOCX processing, Qdrant and retrieval evaluation
+
 ### [VietLPR](https://github.com/nhi2h4ever/VietLPR_v2) · Vietnamese license plate recognition
 
 I worked on two lightweight networks for reading Vietnamese license plates. TinyDBNet locates lines of text, then TinyCRNN reads the characters in each crop. Splitting the task lets us check whether a reading error started with the crop or the recognizer.
