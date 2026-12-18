@@ -3,6 +3,8 @@
 **Computer Engineering student at the University of Danang – University of Science and Technology**  
 AI Engineering Intern at MekongAI · Đà Nẵng, Vietnam
 
+I build computer vision models for small devices and study how AI systems use documents and tools. I like tracing errors back to their source, whether that’s a cropped character on a license plate or a missing table in a retrieved document.
+
 ## Current work at MekongAI
 
 I work on **Retrieval-Augmented Generation (RAG)** and **Agentic Backend**. I trace how a system gets from a user request to an answer and check which steps support the result.
