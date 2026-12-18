@@ -3,7 +3,12 @@
 **Computer Engineering student at the University of Danang – University of Science and Technology**  
 AI Engineering Intern at MekongAI · Đà Nẵng, Vietnam
 
-I build computer vision models for small devices and study how AI systems use documents and tools. I like tracing errors back to their source, whether that’s a cropped character on a license plate or a missing table in a retrieved document.
+## Current work at MekongAI
+
+I work on **Retrieval-Augmented Generation (RAG)** and **Agentic Backend**. I trace how a system gets from a user request to an answer and check which steps support the result.
+
+- **RAG** — I follow PDF and DOCX content through parsing, chunking, indexing and retrieval. I check whether a retrieved passage preserves the original table structure, reading order and source references.
+- **Agentic Backend** — I trace how the agent orchestrator builds context, selects tools and uses their results to decide what to do next. I also examine when it pauses for human input and how it resumes after a decision.
 
 ## Selected projects
 
@@ -30,11 +35,6 @@ Our team built a tool that routes student questions to the right university offi
 I worked on the vision system for a robot that inspects walls. Our team explored YOLO and NanoDet for detecting cracks in a camera feed on Raspberry Pi.
 
 [Demo video](https://github.com/nhi2h4ever/crack_detection_pioneer/blob/main/demo/video_demo.mp4) · [Raspberry Pi code](https://github.com/nhi2h4ever/crack_detection_pioneer/tree/main/for_raspberry) · **Second Prize**, Pioneer Go Up 2025
-
-## AI engineering at MekongAI
-
-- **Document retrieval** — I traced how PDF and DOCX files become searchable text and checked whether the parser preserved tables, reading order and source references.
-- **AI agents** — I studied how an agent selects tools, handles their results and asks for human input. I compared execution traces with the final answers to see which steps I could verify.
 
 ## More work
 
