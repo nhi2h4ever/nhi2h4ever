@@ -1,16 +1,47 @@
-## Hi there 👋
+# Lê Trương Uyển Nhi
 
-<!--
-**nhi2h4ever/nhi2h4ever** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering student at the University of Danang – University of Science and Technology**  
+AI Engineering Intern at MekongAI · Đà Nẵng, Vietnam
 
-Here are some ideas to get you started:
+I build computer vision models for small devices and study how AI systems use documents and tools. I like tracing errors back to their source, whether that’s a cropped character on a license plate or a missing table in a retrieved document.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [VietLPR](https://github.com/nhi2h4ever/VietLPR_v2) · Vietnamese license plate recognition
+
+I worked on two lightweight networks for reading Vietnamese license plates. TinyDBNet locates lines of text, then TinyCRNN reads the characters in each crop. Splitting the task lets us check whether a reading error started with the crop or the recognizer.
+
+[Model definitions](https://github.com/nhi2h4ever/VietLPR_v2/blob/main/vietlpr/models.py) · [Inference pipeline](https://github.com/nhi2h4ever/VietLPR_v2/blob/main/vietlpr/infer.py) · [Synthetic data generator](https://github.com/nhi2h4ever/VietLPR_v2/blob/main/vietlpr/synth_data.py)
+
+### [Edge AI Challenge 2026](https://github.com/nhi2h4ever/Edge-AI) · Traffic signs on ESP32-S3
+
+I worked on a classifier for **10 traffic sign classes** under a 200,000-parameter limit. Our notebook explores knowledge distillation, where a larger model teaches a smaller CNN. The student model uses **150,954 parameters** and takes 32 × 32 RGB images.
+
+[Training and export notebook](https://github.com/nhi2h4ever/Edge-AI/blob/main/chung_k%E1%BA%BFt_EdgeAIArchitecture.ipynb) · **Top 4** in the qualifying round
+
+### [Student FAQ Router](https://github.com/nhi2h4ever/NLP-AI-assistant) · Vietnamese NLP
+
+Our team built a tool that routes student questions to the right university office. It classifies seven topics and flags uncertain cases for staff review. On **446 test questions**, version 1 scored **0.946 macro-F1** for topic classification and **95.3% accuracy** for office routing.
+
+[Model comparison](https://github.com/nhi2h4ever/NLP-AI-assistant/blob/main/reports/v1/so_sanh_mo_hinh.csv) · [Test results](https://github.com/nhi2h4ever/NLP-AI-assistant/blob/main/reports/v1/danh_gia_test.csv) · [Routing logic](https://github.com/nhi2h4ever/NLP-AI-assistant/blob/main/router.py)
+
+### [Surface crack detection](https://github.com/nhi2h4ever/crack_detection_pioneer) · Wall-climbing robot
+
+I worked on the vision system for a robot that inspects walls. Our team explored YOLO and NanoDet for detecting cracks in a camera feed on Raspberry Pi.
+
+[Demo video](https://github.com/nhi2h4ever/crack_detection_pioneer/blob/main/demo/video_demo.mp4) · [Raspberry Pi code](https://github.com/nhi2h4ever/crack_detection_pioneer/tree/main/for_raspberry) · **Second Prize**, Pioneer Go Up 2025
+
+## AI engineering at MekongAI
+
+- **Document retrieval** — I traced how PDF and DOCX files become searchable text and checked whether the parser preserved tables, reading order and source references.
+- **AI agents** — I studied how an agent selects tools, handles their results and asks for human input. I compared execution traces with the final answers to see which steps I could verify.
+
+## More work
+
+- **Smart Campus 2025** — Our team combined QR scanning, camera-based book recognition and a document assistant in a self-service library prototype.
+- **[Tremor-compensating spoon](https://github.com/nhi2h4ever/parkinsonSpoon)** — I worked on PCB layout and motor control for a prototype using an inertial sensor and PID feedback.
+
+**Research recognition** · Second Prize, Student Scientific Research Conference, 2025–2026  
+**Tools** · Python, C++, PyTorch, OpenCV, scikit-learn, Streamlit, Qdrant
+
+<sub>VietLPR, surface crack detection and the spoon prototype are team projects. The linked forks credit the original repositories.</sub>
